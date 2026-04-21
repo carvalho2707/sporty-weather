@@ -1,0 +1,28 @@
+<resources>
+    <string name="weather_title">Weather</string>
+    <string name="weather_search_city">Search city</string>
+    <string name="weather_forecast_title">7-Day Forecast</string>
+    <string name="weather_feels_like">Feels like</string>
+    <string name="weather_humidity">Humidity</string>
+    <string name="weather_wind">Wind</string>
+    <string name="weather_temperature_celsius">%1$.1f\u00B0C</string>
+    <string name="weather_temperature_short">%1$.1f\u00B0</string>
+    <string name="weather_humidity_value">%1$d%%</string>
+    <string name="weather_wind_value">%1$d km/h</string>
+    <string name="day_monday">Monday</string>
+    <string name="day_tuesday">Tuesday</string>
+    <string name="day_wednesday">Wednesday</string>
+    <string name="day_thursday">Thursday</string>
+    <string name="day_friday">Friday</string>
+    <string name="day_saturday">Saturday</string>
+    <string name="day_sunday">Sunday</string>
+    <string name="weather_location_permission_denied_title">Location access needed</string>
+    <string name="weather_location_permission_denied_message">Grant location access to see weather for your current location, or search for a city.</string>
+    <string name="weather_location_permanently_denied_message">Location access is blocked. Enable it in settings to see weather for your current location, or search for a city.</string>
+    <string name="weather_location_unavailable_title">Can\'t get your location</string>
+    <string name="weather_location_unavailable_message">We couldn\'t determine your location. Try again or search for a city.</string>
+    <string name="weather_location_grant_action">Grant access</string>
+    <string name="weather_location_settings_action">Open settings</string>
+    <string name="weather_location_retry_action">Try again</string>
+    <string name="weather_location_search_action">Search for a city</string>
+</resources>
